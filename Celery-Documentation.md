@@ -1,5 +1,5 @@
 # Introduction
-Celery is our chosen tool for scheduling tasks.
+Celery is our chosen tool for scheduling tasks.<br />
 It has a lot of advantages: integration with a django project code, using django's DB for it's logging, etc..
 
 # Celery python files
