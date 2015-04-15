@@ -8,3 +8,20 @@ Used for defining the celery app itself. All pure-celery settings would be imple
 ## tasks.py
 All of the tasks that are to be used in our code are to be written in this python file.
 
+# Celery Daemon Configurations
+In order to make sure celery runs on every BL server we install, please follow the instructions found in the following link:
+[http://docs.celeryproject.org/en/latest/tutorials/daemonizing.html#daemonizing](http://docs.celeryproject.org/en/latest/tutorials/daemonizing.html#daemonizing)
+Our chosen method is to use init scripts to create celeryd.
+These init files should be uploaded to git in the future.
+
+# Use Celery to Create a Task
+## Create The Tasks's Code
+The code that your task performs are to be written in the tasks.py file of the BL project.
+
+Example task:
+`
+@shared_task
+def test_echo(str):
+    logger.info('Testing echo with string {0}'.format(str))
+    return 'The test task executed with argument "%s" ' % str
+`
