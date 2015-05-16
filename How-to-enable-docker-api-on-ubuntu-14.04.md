@@ -10,3 +10,9 @@ DOCKER_OPTS='-H tcp://0.0.0.0:4243 -H unix:///var/run/docker.sock' <br>
 <br>
 And restart the service: <br>
 service docker restart
+
+<br>
+Now intall web sockets to enable noVNC access<br>
+cd /opt<br>
+sudo git clone git://github.com/kanaka/noVNC<br>
+chown -R YOUR_USER:root /opt/noVNC
