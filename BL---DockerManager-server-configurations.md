@@ -6,7 +6,7 @@ chown -R YOUR_USER:root /opt/noVNC
 Install redis (via yum or apt) <br>
 <br>
 pip install django-websocket-redis django djangorestframework django-cors-headers django-filter jsonfield<br>
-pip install docker-py=1.0.0<br>
+pip install docker-py==1.0.0<br>
 <br>
 <br>
 COMPLETE SERVER DEPLOYMENT
